@@ -479,16 +479,6 @@ What we've done here is create a digital 'mini-version' of your town. We taught 
 
 For each potential project, the AI tells us how much flood risk it would reduce in that future scenario, considering how many homes or businesses are in that area (the 'exposure'). Finally, we use a clever mathematical tool to figure out the absolute best combination of projects you can afford with your budget, to get the biggest overall reduction in flood risk. It's about using data and AI to make the smartest investment decisions for flood protection."
 
-### For an Academic Dean:
-
-"This project demonstrates an integrated, interdisciplinary approach to climate change adaptation and resource allocation, particularly in the context of urban flood resilience. We've developed a robust framework that combines:
-
-1.  **Environmental Systems Modeling**: Synthetic geospatial units are used to represent complex urban environments, parameterized by key hydro-geomorphic features like elevation, imperviousness, and soil characteristics.
-2.  **Machine Learning for Predictive Analytics**: A Random Forest Regressor is trained on these features to predict baseline flood risk, serving as a high-fidelity proxy for complex hydrological models while offering computational efficiency.
-3.  **Scenario-Based Risk Assessment**: We simulate future climate scenarios (e.g., varying rainfall intensification) to quantify changes in flood risk and evaluate the performance of interventions under uncertainty.
-4.  **Operations Research for Optimization**: An Integer Programming model is formulated to solve a budget-constrained investment selection problem. The objective is to maximize the cumulative weighted risk reduction (where weights represent economic or social exposure) across different scenarios, by selecting an optimal portfolio of discrete interventions.
-
-This workflow provides a data-driven decision-support tool for urban planners and policymakers. It offers significant academic value by bridging environmental science, AI/ML, and optimization techniques, with direct applicability to pressing societal challenges like climate resilience and sustainable urban development. It could serve as an excellent pedagogical tool or a foundation for further research and grant opportunities in interdisciplinary areas."
 
 ## Summary of the Analysis
 
